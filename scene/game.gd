@@ -2841,7 +2841,7 @@ func _init_arena_enemies() -> void:
 				skeleton_boss_node = en
 				break
 	if not is_instance_valid(skeleton_boss_node):
-		var skel_scene = preload("res://scene/enemy/enemy_knight.tscn")
+		var skel_scene = preload("res://scene/enemy/boss/skeleton_boss.tscn")
 		var skel := skel_scene.instantiate() as CharacterBody2D
 		skel.name = "SkeletonBoss"
 		skel.is_skeleton_boss = true
@@ -8178,11 +8178,11 @@ func _setup_alaric_npc() -> void:
 				alaric_node.play_idle_animation()
 		return
 
-	var knight_scene: PackedScene = load("res://scene/enemy/enemy_knight.tscn")
-	if not knight_scene:
+	var alaric_scene: PackedScene = load("res://scene/enemy/boss/alaric_boss.tscn")
+	if not alaric_scene:
 		return
 
-	var inst := knight_scene.instantiate() as CharacterBody2D
+	var inst := alaric_scene.instantiate() as CharacterBody2D
 	if not inst:
 		return
 

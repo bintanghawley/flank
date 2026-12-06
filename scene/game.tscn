@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c7yak2m4n8p1q" path="res://scene/player/player_knight.tscn" id="5_knight"]
 [ext_resource type="PackedScene" uid="uid://df7k2nab1nd1t" path="res://scene/player/player_bandit.tscn" id="6_bandit"]
 [ext_resource type="PackedScene" path="res://scene/enemy/enemy_knight.tscn" id="7_enemy_knight"]
+[ext_resource type="PackedScene" path="res://scene/enemy/boss/skeleton_boss.tscn" id="12_skeleton_boss"]
 [ext_resource type="PackedScene" uid="uid://b5k8vyg6w3xqm" path="res://scene/ui/gameplay/gameplay_hud.tscn" id="8_hud"]
 [ext_resource type="PackedScene" uid="uid://df7k2nguard1t" path="res://scene/npc/npc_guard.tscn" id="9_npc_guard"]
 [ext_resource type="PackedScene" uid="uid://df7lam2e3p4q1" path="res://scene/world/castle_meeting_hall.tscn" id="10_hall"]
@@ -99,7 +100,7 @@ can_respawn = false
 position = Vector2(3980, 4700)
 can_respawn = false
 
-[node name="SkeletonBoss" parent="." unique_id=110304383 instance=ExtResource("7_enemy_knight")]
+[node name="SkeletonBoss" parent="." unique_id=110304383 instance=ExtResource("12_skeleton_boss")]
 position = Vector2(6200, 8400)
 can_respawn = false
 is_skeleton_boss = true

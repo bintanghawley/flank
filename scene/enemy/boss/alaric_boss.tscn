@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scene/enemy/enemy_knight.tscn" id="1_enemy_knight"]
+[ext_resource type="Script" path="res://scene/enemy/boss/alaric_boss.gd" id="2_alaric_script"]
+
+[node name="AlaricBoss" instance=ExtResource("1_enemy_knight")]
+script = ExtResource("2_alaric_script")
+is_alaric_boss = true
+can_respawn = false
